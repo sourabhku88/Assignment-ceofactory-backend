@@ -12,7 +12,7 @@ app.use(express.json());
 app.use(helmet());
 app.use(
     cors({
-        origin: process.env.ALLOWED_ORIGINS.split(","),
+        origin: process.env.ALLOWED_ORIGINS,
         credentials: true,
     })
 );
